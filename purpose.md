@@ -1,0 +1,1 @@
+I am going to learn SOLID princeiple in this repo . 
